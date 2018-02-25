@@ -1,0 +1,16 @@
+### This is phone formatter that uses custom phone masks.
+
+Mask can be created as PhoneCountry object:
+
+`val phoneCountry = PhoneCountry("GB", "44", 10, "NNNN NNNNNN")`
+
+
+### To start 
+
+* you need to provide PhoneFormatter with list of masks.
+
+  `val phoneFormatter = PhoneFormatter.initialize(phoneCountries)`
+
+* then call 
+
+  `phoneFormatter.format(phoneString)`
