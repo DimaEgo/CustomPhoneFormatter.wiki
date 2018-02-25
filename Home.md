@@ -7,6 +7,8 @@ Mask can be created as PhoneCountry object:
 
 ### To start 
 
+* clone or download repository, copy classes PhoneFormatter and PhoneCountry to your project. 
+
 * you need to provide PhoneFormatter with list of masks.
 
   `val phoneFormatter = PhoneFormatter.initialize(phoneCountries)`
